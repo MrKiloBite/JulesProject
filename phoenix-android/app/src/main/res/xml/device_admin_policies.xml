@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<device-admin>
+    <uses-policies>
+        <!-- No specific policies are needed for this use case,
+             but the file is required for the BIND_DEVICE_ADMIN permission.
+             Activating this as a device admin makes it harder for a non-technical
+             user to uninstall the app. -->
+    </uses-policies>
+</device-admin>
